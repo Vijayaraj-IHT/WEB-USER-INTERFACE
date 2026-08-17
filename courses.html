@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Catalogue | Mepco College Portal</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-bar">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="Mepco Schlenk Engineering College emblem" class="brand-logo">
+      <span class="brand-text">
+        <span class="brand-name">Mepco College Portal</span>
+        <span class="brand-tag">Est. 1984 &middot; Academic Excellence</span>
+      </span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">&#9776;</label>
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html" aria-current="page">Courses</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="departments.html">Departments</a>
+          <ul class="dropdown">
+            <li><a href="departments.html#cse">Computer Science</a></li>
+            <li><a href="departments.html#it">Information Technology</a></li>
+            <li><a href="departments.html#ece">Electronics</a></li>
+            <li><a href="departments.html#mech">Mechanical</a></li>
+            <li><a href="departments.html#civil">Civil</a></li>
+          </ul>
+        </li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="registration.html">Register</a></li>
+        <li class="has-dropdown" tabindex="0">
+          <a href="student-services.html">Student Services</a>
+          <ul class="dropdown">
+            <li><a href="student-services.html#calendar">Academic Calendar</a></li>
+            <li><a href="student-services.html#exam">Examinations</a></li>
+            <li><a href="student-services.html#services">Services</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section" style="padding-bottom:0;">
+    <div class="container">
+      <span class="section-eyebrow">Course Catalogue</span>
+      <h1 class="mt-0">Browse &amp; search courses</h1>
+      <p>Search by course name, code, or department across all five engineering programmes.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <form role="search" class="search-bar" onsubmit="return false;">
+        <label for="course-search" class="visually-hidden" style="position:absolute; left:-9999px;">Search courses</label>
+        <input
+          type="search"
+          id="course-search"
+          name="course-search"
+          list="course-suggestions"
+          placeholder="Search course name, code, or department&hellip;"
+          autocomplete="off"
+          aria-describedby="search-hint">
+        <button type="submit" class="btn btn-primary">Search</button>
+      </form>
+      <p id="search-hint" style="font-size:0.82rem; margin-top:-10px;">Try &ldquo;DBMS&rdquo;, &ldquo;CS301&rdquo;, or &ldquo;Mechanical&rdquo; &mdash; suggestions appear as you type.</p>
+
+      <datalist id="course-suggestions">
+        <!-- Course names -->
+        <option value="Database Management Systems">
+        <option value="Operating Systems">
+        <option value="Design and Analysis of Algorithms">
+        <option value="Computer Networks">
+        <option value="Analog Communications">
+        <option value="Digital Communications">
+        <option value="Thermodynamics">
+        <option value="Fluid Mechanics">
+        <option value="Structural Analysis">
+        <option value="Environmental Science">
+        <!-- Course codes -->
+        <option value="CS301"><option value="CS302"><option value="CS405">
+        <option value="IT201"><option value="IT304">
+        <option value="EC210"><option value="EC311">
+        <option value="ME150"><option value="ME260">
+        <option value="CE120"><option value="CE225">
+        <!-- Departments -->
+        <option value="Computer Science"><option value="Information Technology">
+        <option value="Electronics"><option value="Mechanical Engineering"><option value="Civil Engineering">
+      </datalist>
+
+      <div class="table-wrap">
+        <table class="ledger">
+          <caption>Semester Course Offerings &mdash; All Departments</caption>
+          <thead>
+            <tr>
+              <th scope="col">Code</th>
+              <th scope="col">Course Name</th>
+              <th scope="col">Department</th>
+              <th scope="col">Credits</th>
+              <th scope="col">Semester</th>
+              <th scope="col">Faculty</th>
+              <th scope="col">Capacity</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="code" data-label="Code">CS301</td>
+              <td data-label="Course Name">
+                Database Management Systems
+                <ul class="prereq-list"><li>Data Structures</li><li>Discrete Mathematics</li></ul>
+              </td>
+              <td data-label="Department"><span class="badge-dept">CSE</span></td>
+              <td data-label="Credits">4</td>
+              <td data-label="Semester">5</td>
+              <td data-label="Faculty">Dr. A. Meena</td>
+              <td data-label="Capacity">60</td>
+              <td data-label="Status"><span class="status-pill status-open">Open</span></td>
+            </tr>
+            <tr>
+              <td class="code" data-label="Code">CS302</td>
+              <td data-label="Course Name">
+                Operating Systems
+                <ul class="prereq-list"><li>Computer Organization</li></ul>
+              </td>
+              <td data-label="Department"><span class="badge-dept">CSE</span></td>
+              <td data-label="Credits">4</td>
+              <td data-label="Semester">5</td>
+              <td data-label="Faculty">Dr. R. Kumar</td>
+              <td data-label="Capacity">60</td>
+              <td data-label="Status"><span class="status-pill status-full">Full</span></td>
+            </tr>
+            <tr>
+              <td class="code" data-label="Code">CS405</td>
+              <td data-label="Course Name">
+                Design and Analysis of Algorithms
+                <ul class="prereq-list"><li>Data Structures</li><li>Programming in C</li></ul>
+              </td>
+              <td data-label="Department"><span class="badge-dept">CSE</span></td>
+              <td data-label="Credits">4</td>
+              <td data-label="Semester">7</td>
+              <td data-label="Faculty">Dr. S. Iyer</td>
+              <td data-label="Capacity">55</td>
+              <td data-label="Status"><span class="status-pill status-open">Open</span></td>
+            </tr>
+            <tr>
+              <td class="code" data-label="Code">IT201</td>
+              <td data-label="Course Name">
+                Computer Networks
+                <ul class="prereq-list"><li>Operating Systems Basics</li></ul>
+              </td>
+              <td data-label="Department"><span class="badge-dept">IT</span></td>
+              <td data-label="Credits">3</td>
+              <td data-label="Semester">4</td>
+              <td data-label="Faculty">Dr. K. Priya</td>
+              <td data-label="Capacity">50</td>
+              <td data-label="Status"><span class="status-pill status-open">Open</span></td>
+            </tr>
+            <tr>
+              <td class="code" data-label="Code">IT304</td>
+              <td data-label="Course Name">
+                Database Management Systems
+                <ul class="prereq-list"><li>Data Structures</li></ul>
+              </td>
+              <td data-label="Department"><span class="badge-dept">IT</span></td>
+              <td data-label="Credits">4</td>
+              <td data-label="Semester">5</td>
+              <td data-label="Faculty">Dr. N. Raj</td>
+              <td data-label="Capacity">55</td>
+              <td data-label="Status"><span class="status-pill status-closed">Closed</span></td>
+            </tr>
+            <tr>
+              <td class="code" data-label="Code">EC210</td>
+              <td data-label="Course Name">
+                Analog Communications
+                <ul class="prereq-list"><li>Signals and Systems</li></ul>
+              </td>
+              <td data-label="Department"><span class="badge-dept">ECE</span></td>
+              <td data-label="Credits">3</td>
+              <td data-label="Semester">4</td>
+              <td data-label="Faculty">Dr. V. Suresh</td>
+              <td data-label="Capacity">45</td>
+              <td data-label="Status"><span class="status-pill status-open">Open</span></td>
+            </tr>
+            <tr>
+              <td class="code" data-label="Code">EC311</td>
+              <td data-label="Course Name">
+                Digital Communications
+                <ul class="prereq-list"><li>Analog Communications</li></ul>
+              </td>
+              <td data-label="Department"><span class="badge-dept">ECE</span></td>
+              <td data-label="Credits">3</td>
+              <td data-label="Semester">5</td>
+              <td data-label="Faculty">Dr. P. Latha</td>
+              <td data-label="Capacity">45</td>
+              <td data-label="Status"><span class="status-pill status-full">Full</span></td>
+            </tr>
+            <tr>
+              <td class="code" data-label="Code">ME150</td>
+              <td data-label="Course Name">
+                Thermodynamics
+                <ul class="prereq-list"><li>Applied Physics</li></ul>
+              </td>
+              <td data-label="Department"><span class="badge-dept">MECH</span></td>
+              <td data-label="Credits">4</td>
+              <td data-label="Semester">3</td>
+              <td data-label="Faculty">Dr. M. Anand</td>
+              <td data-label="Capacity">60</td>
+              <td data-label="Status"><span class="status-pill status-open">Open</span></td>
+            </tr>
+            <tr>
+              <td class="code" data-label="Code">ME260</td>
+              <td data-label="Course Name">
+                Fluid Mechanics
+                <ul class="prereq-list"><li>Thermodynamics</li></ul>
+              </td>
+              <td data-label="Department"><span class="badge-dept">MECH</span></td>
+              <td data-label="Credits">3</td>
+              <td data-label="Semester">4</td>
+              <td data-label="Faculty">Dr. J. Bose</td>
+              <td data-label="Capacity">50</td>
+              <td data-label="Status"><span class="status-pill status-open">Open</span></td>
+            </tr>
+            <tr>
+              <td class="code" data-label="Code">CE120</td>
+              <td data-label="Course Name">
+                Structural Analysis
+                <ul class="prereq-list"><li>Engineering Mechanics</li></ul>
+              </td>
+              <td data-label="Department"><span class="badge-dept">CIVIL</span></td>
+              <td data-label="Credits">4</td>
+              <td data-label="Semester">4</td>
+              <td data-label="Faculty">Dr. T. Devi</td>
+              <td data-label="Capacity">40</td>
+              <td data-label="Status"><span class="status-pill status-open">Open</span></td>
+            </tr>
+            <tr>
+              <td class="code" data-label="Code">CE225</td>
+              <td data-label="Course Name">
+                Environmental Science
+                <ul class="prereq-list"><li>None</li></ul>
+              </td>
+              <td data-label="Department"><span class="badge-dept">CIVIL</span></td>
+              <td data-label="Credits">3</td>
+              <td data-label="Semester">3</td>
+              <td data-label="Faculty">Dr. G. Nair</td>
+              <td data-label="Capacity">65</td>
+              <td data-label="Status"><span class="status-pill status-open">Open</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="margin-top:var(--space-3);">Ready to enrol? <a href="registration.html">Go to Course Registration &rarr;</a></p>
+    </div>
+  </section>
+</main>
+
+<script src="js/validation.js" defer></script>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Mepco College Portal</h4>
+        <p style="color:#93A3B3; font-size:0.85rem;">Affiliated to Anna University. Committed to academic excellence since 1984.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="registration.html">Registration</a></li>
+          <li><a href="student-services.html">Student Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Student Services</h4>
+        <ul>
+          <li><a href="student-services.html#calendar">Academic Calendar</a></li>
+          <li><a href="student-services.html#exam">Examinations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Mepco Engineering College Rd, Sivakasi, Tamil Nadu</li>
+          <li>+91 4562 235 000</li>
+          <li>info@mepcoportal.edu.in</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2026 Mepco Schlenk Engineering College. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
